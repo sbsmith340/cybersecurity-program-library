@@ -22,6 +22,9 @@ private.
 - **Source-verified crosswalks.** Every framework mapping is generated from the
   publisher's own crosswalk (NIST OSCAL content, the NIST CSF 2.0 Reference Tool, NIST's
   OLIR crosswalk to ISO/IEC 27001:2022, and CIS's mapping to SP 800-53), not from memory.
+- **AI-assisted, human-approved.** Drafts come out of my multi-agent AI lab: an OpenAI
+  model researches, Claude Code drafts and Codex reviews independently. I approve every
+  phase gate and every document, and nothing is accepted on a model's word alone.
 
 ## Phases
 
